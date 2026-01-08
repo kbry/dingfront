@@ -1,0 +1,119 @@
+.user-info-container {
+  min-height: 100vh;
+  background-color: #f7f8fa;
+  padding-bottom: 32rpx;
+}
+
+.user-header {
+  background: linear-gradient(135deg, #1890ff 0%, #36cfc9 100%);
+  padding: 48rpx 32rpx;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.avatar-container {
+  width: 160rpx;
+  height: 160rpx;
+  margin: 0 auto 24rpx;
+  border-radius: 50%;
+  background: #fff;
+  padding: 4rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.user-name {
+  font-size: 36rpx;
+  font-weight: 500;
+  margin-bottom: 8rpx;
+}
+
+.user-role {
+  font-size: 28rpx;
+  opacity: 0.9;
+}
+
+.info-section {
+  padding: 32rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+  padding-left: 16rpx;
+  border-left: 4rpx solid #1890ff;
+}
+
+.user-info-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.05);
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  display: flex;
+  align-items: center;
+}
+
+.iconfont {
+  font-size: 32rpx;
+  margin-right: 12rpx;
+  color: #1890ff;
+}
+
+.label-text {
+  color: #666;
+  font-size: 28rpx;
+}
+
+.value {
+  color: #333;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+.level-tag {
+  padding: 4rpx 16rpx;
+  border-radius: 24rpx;
+  font-size: 24rpx;
+}
+
+.level-0 {
+  background-color: #f0f0f0;
+  color: #666;
+}
+
+.level-1 {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.level-2 {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+.level-100 {
+  background-color: #fff7e6;
+  color: #fa8c16;
+} 

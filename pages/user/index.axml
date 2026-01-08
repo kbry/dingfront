@@ -1,0 +1,56 @@
+<view class="user-info-container">
+  <view class="user-header">
+    <view class="avatar-container">
+      <image class="avatar" src="https://gw.alicdn.com/tfs/TB1.6MBb8f0gK0jSZKzXXaK2pXa-200-200.png" />
+    </view>
+    <view class="user-name">{{userInfo.name}}</view>
+    <view class="user-role">{{sysLevelMap[userInfo.sys_level]}}</view>
+  </view>
+
+  <view class="info-section">
+    <view class="section-title">基本信息</view>
+    <view class="user-info-card">
+      <view class="info-item">
+        <view class="info-label">
+          <text class="iconfont icon-user"></text>
+          <text class="label-text">用户姓名</text>
+        </view>
+        <text class="value">{{userInfo.name}}</text>
+      </view>
+      <view class="info-item">
+        <view class="info-label">
+          <text class="iconfont icon-id"></text>
+          <text class="label-text">用户ID</text>
+        </view>
+        <text class="value">{{userInfo.userid}}</text>
+      </view>
+      <view class="info-item">
+        <view class="info-label">
+          <text class="iconfont icon-id"></text>
+          <text class="label-text">UnionID</text>
+        </view>
+        <text class="value">{{userInfo.unionid}}</text>
+      </view>
+      <view class="info-item">
+        <view class="info-label">
+          <text class="iconfont icon-id"></text>
+          <text class="label-text">phone</text>
+        </view>
+        <text class="value">{{userInfo.mobile}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="info-section">
+    <view class="section-title">系统信息</view>
+    <view class="user-info-card">
+      <view class="info-item">
+        <view class="info-label">
+          <text class="iconfont icon-level"></text>
+          <text class="label-text">用户级别</text>
+        </view>
+        <text class="value level-tag level-{{userInfo.sys_level}}">{{sysLevelMap[userInfo.sys_level]}}</text>
+      </view>
+    </view>
+  </view>
+</view>

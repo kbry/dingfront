@@ -1,0 +1,8 @@
+<view class="container">
+  <view class="content">
+    <text class="title">欢迎使用</text>
+    <button class="stripe-button" onTap="handleButtonTap">
+      <text class="button-text">获取安全码</text>
+    </button>
+  </view>
+</view>
